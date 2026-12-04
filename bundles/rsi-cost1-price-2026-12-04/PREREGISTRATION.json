@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.rsi_cost1.prereg.v1",
+ "study": "RSI-COST-1",
+ "title": "The price of capacity vs the price of reuse",
+ "frozen_at": "2026-12-04T18:58:26.531321Z",
+ "salt_commitment": "0062a566b2b1a5f8d13aa8a31aeb09f91687e4b5672cccbc603b87e8334635c3",
+ "design": {
+  "dev_budgets": [
+   8,
+   16,
+   32,
+   64,
+   128,
+   256
+  ],
+  "caps": [
+   8,
+   16,
+   24,
+   32,
+   48,
+   56,
+   64,
+   72
+  ],
+  "salts": [
+   "cost-alpha",
+   "cost-beta"
+  ],
+  "worlds_per_salt": 3,
+  "cost_unit": "one development label read + one stored item",
+  "redundant_motifs": 8
+ },
+ "hypotheses": {
+  "H1_redundant_price_at_most_64": {
+   "threshold": 64
+  },
+  "H2_independent_at_least_2x": {
+   "ratio": 2.0
+  },
+  "H3_at_equal_cost_redundant_wins": {
+   "cost": 64,
+   "sesoi": 0.2
+  },
+  "H4_monotone": {
+   "direction": "coverage non-decreasing in D and C"
+  }
+ },
+ "falsifiers": {
+  "H1": "price(REDUNDANT) > 64",
+  "H2": "price(INDEP) / price(REDUNDANT) < 2",
+  "H3": "coverage(REDUNDANT,64) - coverage(INDEP,64) < 0.20",
+  "H4": "coverage decreases with more labels or items"
+ },
+ "prediction": "reuse is cheaper than capacity: the redundant route reaches 0.90 for a fraction of the labels+items.",
+ "honesty": [
+  "constructed permutation substrate",
+  "deterministic",
+  "same team",
+  "0 external attestations"
+ ]
+}

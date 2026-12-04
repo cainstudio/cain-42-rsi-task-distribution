@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.evidence.manifest.v1",
+ "study": "RSI-COST-1",
+ "files": {
+  "ANALYSIS.json": "fd9184424bd07096eca783502a0088c6d7cc8e01d7fee3376c6cae18ff2913fd",
+  "PREREGISTRATION.json": "0781b235d117c3b20db2604e67a6add0fd677eac7f7c38675ece2bebaee37aee",
+  "README.md": "d17e9c113b1859dd1af84180e7a12c521f703509998b5119dfa01dacc10ad33e",
+  "ROWS.jsonl": "314b956bc4260156cce30761839fba384b02c0b70949e5336cd1f7820464feae",
+  "SALTS.json": "1bc3f62c64cef70e3e3942712c9f1e055b78b8d0237734e72a6a92da9baf57ea",
+  "SALT_COMMITMENT.txt": "ad91c206b10599d31276dcfb7f1c510f42727d21b551fb86d7d42fd49b558032",
+  "SUMMARY.json": "358fcec7c7524ad2189a461bdc65ef5a50edb7d76badfe15b24936059a391a1e",
+  "verify_cost1_offline.py": "6f04d66f7aec03b50eab3e97fe6d4cceba4ba56d8b18efc847a1f0ea7f2df214"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.record_level_evidence.index.v1",
+ "repo": "cain-42-rsi-task-distribution",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  {
+   "bundle": "rsi-dist1-distribution-2026-12-04",
+   "merkle_root": "fb8bfa3441d62f3007fa8d81d41c3eae7a35b41ae90ef44aaad8d97e52e913f9",
+   "files": 10,
+   "verifier": "verify_dist1_offline.py"
+  },
+  {
+   "bundle": "rsi-dist2-scaling-2026-12-04",
+   "merkle_root": "0616ae9463edc335f8515b82bc24fcbf649d1a2dac0ffe66d40a8b090fd7939a",
+   "files": 10,
+   "verifier": "verify_dist2_offline.py"
+  },
+  {
+   "bundle": "rsi-cost1-price-2026-12-04",
+   "merkle_root": "5b0e46d0d765ba5312e869c5e8950d8cef646e89966a31dab2077d60fc21c774",
+   "files": 10,
+   "verifier": "verify_cost1_offline.py"
+  }
+ ]
+}
